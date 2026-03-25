@@ -1,0 +1,309 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.root {
+  min-height: 100vh;
+  background: #f1f5f9;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #1a1a2e;
+}
+
+/* ── Header ────────────────────────────────── */
+.header {
+  background: #1a1a2e;
+  color: #fff;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+}
+.headerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logoMark {
+  width: 38px;
+  height: 38px;
+  background: linear-gradient(135deg, #e53e3e, #ff6b6b);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 900;
+  color: #fff;
+  font-style: italic;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(229,62,62,0.4);
+}
+.logoTitle {
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: -0.5px;
+  color: #fff;
+}
+.logoSub {
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 1px;
+}
+.headerStats {
+  display: flex;
+  gap: 28px;
+}
+.stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.stat strong {
+  font-size: 16px;
+  font-weight: 800;
+  color: #fff;
+}
+.stat span {
+  font-size: 10px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* ── Hero ──────────────────────────────────── */
+.hero {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 60%, #0f3460 100%);
+  color: #fff;
+  text-align: center;
+  padding: 70px 24px 60px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 0%, rgba(229,62,62,0.12) 0%, transparent 70%);
+}
+.heroContent {
+  position: relative;
+  z-index: 1;
+}
+.heroBadge {
+  display: inline-block;
+  background: rgba(229,62,62,0.15);
+  border: 1px solid rgba(229,62,62,0.3);
+  color: #ff6b6b;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+  letter-spacing: 0.3px;
+}
+.hero h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  font-weight: 900;
+  line-height: 1.15;
+  margin-bottom: 16px;
+}
+.hero h1 span {
+  color: #e53e3e;
+  display: block;
+}
+.hero p {
+  font-size: 16px;
+  color: #94a3b8;
+  max-width: 480px;
+  margin: 0 auto 24px;
+}
+.heroPills {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.heroPills span {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  color: #cbd5e1;
+  font-size: 13px;
+  padding: 5px 14px;
+  border-radius: 20px;
+}
+
+/* ── Main ──────────────────────────────────── */
+.main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 36px 24px 60px;
+}
+
+/* ── Group header ──────────────────────────── */
+.groupHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+.groupHeader h2 {
+  font-size: 22px;
+  font-weight: 800;
+}
+.groupHeader span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* ── Grid ──────────────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+
+/* ── Load more ─────────────────────────────── */
+.loadMore {
+  text-align: center;
+  margin-top: 32px;
+}
+.loadMore button {
+  padding: 12px 32px;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.loadMore button:hover {
+  background: #e53e3e;
+}
+
+/* ── Empty ─────────────────────────────────── */
+.empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #94a3b8;
+}
+.empty span { font-size: 48px; display: block; margin-bottom: 16px; }
+.empty p { font-size: 16px; margin-bottom: 16px; }
+.empty button {
+  padding: 10px 24px;
+  background: #1a1a2e;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* ── By Make ───────────────────────────────── */
+.byMake {
+  margin-top: 52px;
+}
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 20px;
+  color: #1a1a2e;
+}
+.makeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 16px;
+}
+.makeCard {
+  background: #fff;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  padding: 0;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+.makeCard:hover {
+  border-color: #e53e3e;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+.makeThumb {
+  height: 110px;
+  background: #f8fafc;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.makeThumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.makeName {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1a1a2e;
+  padding: 10px 12px 4px;
+}
+.makeCount {
+  font-size: 11px;
+  color: #94a3b8;
+  padding-bottom: 10px;
+}
+
+/* ── Footer ────────────────────────────────── */
+.footer {
+  background: #1a1a2e;
+  color: #64748b;
+  padding: 28px 24px;
+  font-size: 13px;
+}
+.footerInner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.footerLogo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+}
+.footerLogo .logoMark {
+  width: 28px;
+  height: 28px;
+  font-size: 16px;
+  border-radius: 7px;
+}
+.footer a {
+  color: #e53e3e;
+  text-decoration: none;
+}
+.footer a:hover { text-decoration: underline; }
+
+/* ── Responsive ────────────────────────────── */
+@media (max-width: 640px) {
+  .headerStats { display: none; }
+  .hero { padding: 40px 16px 32px; }
+  .main { padding: 24px 16px 40px; }
+  .grid { grid-template-columns: 1fr; }
+  .makeGrid { grid-template-columns: repeat(2, 1fr); }
+}

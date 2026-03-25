@@ -1,0 +1,34 @@
+HOW TO RE-SCRAPE AND REBUILD
+==============================
+
+Step 1 — Go into the scraper folder and run the scraper:
+
+    cd "/home/alina/Fiverr Projects/2025/cars-data-scrap/scraper"
+    node scraper.js --carsPerMake 10
+
+    Options you can change:
+      --carsPerMake 10     how many cars to scrape per make (e.g. 5, 10, 20)
+      --maxPages 1         how many listing pages to go through per model
+      --concurrency 2      how many cars to scrape in parallel
+
+Step 2 — Copy the scraped data into the React app:
+
+    node copy-to-react.js
+
+Step 3 — Go back to root and rebuild the React app:
+
+    cd "/home/alina/Fiverr Projects/2025/cars-data-scrap"
+    npm run build
+
+Step 4 — Deploy:
+    - Push to GitHub
+    - Netlify will auto-detect the build and deploy from the dist/ folder
+    - Or drag-and-drop the dist/ folder at https://app.netlify.com/drop
+
+==============================
+All scraped data is saved to:
+    scraper/data/cars.json
+
+React app data file is at:
+    src/data/cars.json
+==============================
